@@ -1,0 +1,44 @@
+{
+    "selected_model": "XGBoost",
+    "cv_results": [
+        {
+            "model": "Logistic Regression",
+            "cv_roc_auc": 0.8093220256709692,
+            "cv_pr_auc": 0.4125993946999197,
+            "cv_recall": 0.7626967093129158,
+            "cv_f1": 0.4492492397979708
+        },
+        {
+            "model": "Random Forest",
+            "cv_roc_auc": 0.8077614145111589,
+            "cv_pr_auc": 0.42287180087557885,
+            "cv_recall": 0.7442482742349171,
+            "cv_f1": 0.44987347297388747
+        },
+        {
+            "model": "XGBoost",
+            "cv_roc_auc": 0.8146433989295943,
+            "cv_pr_auc": 0.4332529069121326,
+            "cv_recall": 0.7764440423367406,
+            "cv_f1": 0.45119212144361553
+        }
+    ],
+    "test_accuracy": 0.7083342412027454,
+    "test_precision": 0.31734465545929197,
+    "test_recall": 0.7880039891722468,
+    "test_f1": 0.4524705497382199,
+    "test_roc_auc": 0.8187335186558213,
+    "test_pr_auc": 0.44583872645628336,
+    "test_specificity": 0.6939499948554378,
+    "confusion_matrix": [
+        [
+            26978,
+            11898
+        ],
+        [
+            1488,
+            5531
+        ]
+    ],
+    "test_records": 45895
+}

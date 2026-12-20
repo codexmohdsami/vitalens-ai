@@ -1,0 +1,52 @@
+{
+    "selected_model": "Logistic Regression",
+    "cv_roc_auc": 0.8943008682139117,
+    "test_accuracy": 0.8852459016393442,
+    "test_precision": 0.8387096774193549,
+    "test_recall_sensitivity": 0.9285714285714286,
+    "test_specificity": 0.8484848484848485,
+    "test_f1": 0.8813559322033898,
+    "test_roc_auc": 0.9653679653679654,
+    "confusion_matrix": [
+        [
+            28,
+            5
+        ],
+        [
+            2,
+            26
+        ]
+    ],
+    "test_records": 61,
+    "model_comparison": [
+        {
+            "model": "Logistic Regression",
+            "cv_roc_auc": 0.8943008682139117,
+            "best_parameters": {
+                "classifier__class_weight": null,
+                "classifier__C": 0.1
+            }
+        },
+        {
+            "model": "Random Forest",
+            "cv_roc_auc": 0.8931350855263899,
+            "best_parameters": {
+                "classifier__n_estimators": 100,
+                "classifier__min_samples_split": 5,
+                "classifier__min_samples_leaf": 1,
+                "classifier__max_depth": 3,
+                "classifier__class_weight": "balanced"
+            }
+        },
+        {
+            "model": "SVM",
+            "cv_roc_auc": 0.8854957039739648,
+            "best_parameters": {
+                "classifier__kernel": "linear",
+                "classifier__gamma": "scale",
+                "classifier__class_weight": null,
+                "classifier__C": 1
+            }
+        }
+    ]
+}

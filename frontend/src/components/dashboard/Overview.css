@@ -1,0 +1,14 @@
+.vl-dashboard-wrapper {
+  min-height: 100vh;
+  background: var(--vl-bg-gradient);
+  color: var(--vl-text);
+  padding: 18px 24px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* TOP BAR */
+.vl-topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 8px; }
+.vl-greeting h3 { font-size: 1rem; font-weight: 600; margin: 0; color: var(--vl-text); }
+.vl-greeting p { font-size: 0.78rem; color: var(--vl-text

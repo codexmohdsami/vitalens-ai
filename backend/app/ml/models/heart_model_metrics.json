@@ -1,0 +1,54 @@
+{
+    "dataset": "UCI Cleveland Heart Disease",
+    "random_state": 42,
+    "train_records": 242,
+    "test_records": 61,
+    "selected_model": "Logistic Regression",
+    "cross_validation": {
+        "Logistic Regression": {
+            "mean_cv_roc_auc": 0.9024931590148981,
+            "std_cv_roc_auc": 0.01443995119614911
+        },
+        "Random Forest": {
+            "mean_cv_roc_auc": 0.8955519520736914,
+            "std_cv_roc_auc": 0.03281244448153895
+        },
+        "XGBoost": {
+            "mean_cv_roc_auc": 0.8712582908235083,
+            "std_cv_roc_auc": 0.024734946187278582
+        }
+    },
+    "test_metrics": {
+        "accuracy": 0.8852459016393442,
+        "precision": 0.8387096774193549,
+        "sensitivity": 0.9285714285714286,
+        "specificity": 0.8484848484848485,
+        "f1_score": 0.8813559322033898,
+        "roc_auc": 0.9664502164502166
+    },
+    "confusion_matrix": {
+        "true_negative": 28,
+        "false_positive": 5,
+        "false_negative": 2,
+        "true_positive": 26
+    },
+    "features": [
+        "age",
+        "trestbps",
+        "chol",
+        "thalach",
+        "oldpeak",
+        "sex",
+        "cp",
+        "fbs",
+        "restecg",
+        "exang",
+        "slope",
+        "ca",
+        "thal"
+    ],
+    "target_mapping": {
+        "0": "No disease label",
+        "1": "Disease-present label"
+    }
+}
